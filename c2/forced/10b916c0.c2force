@@ -1,0 +1,7 @@
+# 10b916c0 @LurEarlyExit@8 (src/c2/lur.c): a forced match under /LTCG (c2force --ltcg, exit 7 REVIEW: edx holds a leftover
+# at the ret; both of the original's callers, 10b93d00 and 10b94d00, test only eax, and 15.00's PDB returns int).
+# Replay: uv run tools/c2force.py src/c2/lur.c --func @LurEarlyExit@8 --asm-vs ORIG.s --ltcg --directives src/c2/forced/10b916c0.c2force -- /MD /Gy /Gr /TC
+# c2force directives (docs/c2/c2force.md) for lur.c, c2 14.00: an oracle's input; a build forced with them is never a match
+scratch @LurEarlyExit@8 t165 eax
+scratch @LurEarlyExit@8 t80 ecx
+# REVIEW (not an equivalent: verdict REVIEW at bdiff 0): retail returns a value in edx:eax; our source returns a 32-bit value (eax) (ret at +0x4a (last written at 39); the unforced compile leaves another value there (mov edx, dword ptr [ecx+364]; forced: mov edx, dword ptr [eax+364]): a forced choice put it there). Byte equality can hide a missing return value: check retail's callers (do they read edx after the call?) and add the return to the source, or show the value is a dead temporary.

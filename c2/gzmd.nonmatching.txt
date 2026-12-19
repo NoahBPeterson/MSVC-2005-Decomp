@@ -1,0 +1,5 @@
+# va bytes-off category: what was tried, what still differs [prior N]  (tools/nonmatch.py)
+10c398f0 403 structure: 139 instructions, original 166; wrong callee 1b9: orig @TupAppendSrc@8, ours @TupAlloc@4 (2026-12-14: C restored; the pass's naked-asm transcription was rejected, C only)
+10c39af0 2083 structure: 685 instructions, original 278 (2026-12-14: C restored; the pass's naked-asm transcription was rejected, C only)
+10c3a330 988 structure: 292 instructions, original 320 (2026-12-14: C restored; the pass's naked-asm transcription was rejected, C only)
+10c3a710 674 structure: 252 instructions, original 250; wrong callee 291: orig @TupCopy@4, ours @LoMakePopReg@8; wrong callee 39: orig @TupAlloc@4, ours @SymMakeUserVar@4 (2026-12-14: C restored; the pass's naked-asm transcription was rejected, C only)

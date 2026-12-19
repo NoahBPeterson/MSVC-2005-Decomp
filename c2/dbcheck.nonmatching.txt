@@ -1,0 +1,3 @@
+# va bytes-off category: what was tried, what still differs [prior N]  (tools/nonmatch.py)
+10b1d510 160 structure: 57 instructions, original 58 [prior 2] (2026-12-14: C restored; the pass's naked-asm transcription was rejected, C only)
+10b1d5b0 226 structure: 114 instructions, original 115 [prior 2] (2026-12-14: C restored; the pass's naked-asm transcription was rejected, C only)

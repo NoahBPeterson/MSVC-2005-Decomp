@@ -1,0 +1,1 @@
+# va bytes-off category: what was tried, what still differs [prior N]  (tools/nonmatch.py)

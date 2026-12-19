@@ -1,0 +1,4 @@
+# 10be3f30 @SsaOptHshIndir@4 (src/c2/ssa_alias.c): a forced match under /LTCG; derived by tools/c2fltcg.py derive (c2force --ltcg).
+# Replay: uv run tools/c2force.py src/c2/ssa_alias.c --func @SsaOptHshIndir@4 --asm-vs ORIG.s --ltcg --directives src/c2/forced/10be3f30.c2force -- /MD /Gy /Gr /TC
+# c2force directives (docs/c2/c2force.md) for ssa_alias.c, c2 14.00: an oracle's input; a build forced with them is never a match
+order @SsaOptHshIndir@4 11 11 < 12 < 10 < 13 < 14 < 15 < 16

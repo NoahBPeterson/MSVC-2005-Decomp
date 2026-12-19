@@ -1,0 +1,4 @@
+# 10b4a5f0 @GoptAddUniqueUse@8 (src/c2/globopt.c): a forced match under /LTCG; derived by tools/c2fltcg.py derive (c2force --ltcg).
+# Replay: uv run tools/c2force.py src/c2/globopt.c --func @GoptAddUniqueUse@8 --asm-vs ORIG.s --ltcg --directives src/c2/forced/10b4a5f0.c2force -- /MD /Gy /Gr /TC
+# c2force directives (docs/c2/c2force.md) for globopt.c, c2 14.00: an oracle's input; a build forced with them is never a match
+order @GoptAddUniqueUse@8 2 2 < 4 < 5 < 3

@@ -1,0 +1,5 @@
+# va bytes-off category: what was tried, what still differs [prior N]  (tools/nonmatch.py)
+10b60960 26 nearmiss: same instruction count (55), 26 bytes off aligned; cause not yet known [prior 3]
+10b60a00 43 structure: 55 instructions, original 54 [prior 3]
+10cd5c70 207 structure: 88 instructions, original 93 [prior 3]
+10cd5d70 1529 structure: 490 instructions, original 441 [prior 2]

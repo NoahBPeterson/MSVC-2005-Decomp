@@ -1,0 +1,6 @@
+# 10ba8c10 @MsEstimateOpcodeCost@8 (src/c2/mulshift.c): a forced match under /LTCG; derived by tools/c2fltcg.py derive (c2force --ltcg).
+# Replay: uv run tools/c2force.py src/c2/mulshift.c --func @MsEstimateOpcodeCost@8 --asm-vs ORIG.s --ltcg --directives src/c2/forced/10ba8c10.c2force -- /MD /Gy /Gr /TC
+# c2force directives (docs/c2/c2force.md) for mulshift.c, c2 14.00: an oracle's input; a build forced with them is never a match
+order @MsEstimateOpcodeCost@8 2 2 < 1 < 3
+order @MsEstimateOpcodeCost@8 6 2 < 1 < 3
+order @MsEstimateOpcodeCost@8 10 2 < 1 < 3

@@ -1,0 +1,7 @@
+# 10b8cc90 @LtcgGetOrderList@4 (src/c2/ltcg.c): a forced match under /LTCG (dsfix: a source fix, then c2force --ltcg).
+# Replay: uv run tools/c2force.py src/c2/ltcg.c --func @LtcgGetOrderList@4 --asm-vs ORIG.s --ltcg --directives src/c2/forced/10b8cc90.c2force -- /MD /Gy /Gr /TC
+# c2force directives (docs/c2/c2force.md) for ltcg.c, c2 14.00: an oracle's input; a build forced with them is never a match
+scratch @LtcgGetOrderList@4 t250 ecx
+# trimmed (applied in part; the forced code holds without it): order @LtcgGetOrderList@4 5 8 < 2 < 3 < 4 < 1 < 5 < 6 < 7 < 9
+#   refused 8<2: not-ready (lex 8 waits on unissued lex 7)
+#   BLOCKS cut:7>8 control

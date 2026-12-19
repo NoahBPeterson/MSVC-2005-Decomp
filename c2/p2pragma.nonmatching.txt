@@ -1,0 +1,3 @@
+# va bytes-off category: what was tried, what still differs [prior N]  (tools/nonmatch.py)
+10bba130 310 structure: 238 instructions, original 243 [prior 3] (2026-12-14: C restored; the pass's naked-asm transcription was rejected, C only)
+10bba400 58 nearmiss: same instruction count (61), 58 bytes off aligned; cause not yet known [prior 3] (2026-12-14: C restored; the pass's naked-asm transcription was rejected, C only)

@@ -1,0 +1,2 @@
+# c2force directives (docs/c2/c2force.md) for pogo.c, c2 14.00: an oracle's input; a build forced with them is never a match
+order @PogoBiasedBranch@8 1 1 < 2 < 3

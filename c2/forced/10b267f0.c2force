@@ -1,0 +1,4 @@
+# 10b267f0 @FactHashAdd@4 (src/c2/factor.c): a forced match under /LTCG; derived by tools/c2fltcg.py derive (c2force --ltcg).
+# Replay: uv run tools/c2force.py src/c2/factor.c --func @FactHashAdd@4 --asm-vs ORIG.s --ltcg --directives src/c2/forced/10b267f0.c2force -- /MD /Gy /Gr /TC
+# c2force directives (docs/c2/c2force.md) for factor.c, c2 14.00: an oracle's input; a build forced with them is never a match
+order @FactHashAdd@4 3 10 < 11 < 12 < 13
